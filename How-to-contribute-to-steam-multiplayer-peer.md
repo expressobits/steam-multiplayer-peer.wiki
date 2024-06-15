@@ -16,4 +16,10 @@ TODO
 TODO
 
 ## Contributing to the bomber-demo
-TODO
+
+Our demonstration contained in the demo branch is used to test how the peer adapts to a ready-made example with enet peer, making it easier for users to identify how to easily integrate the peer into an enet project.
+
+The demo can be downloaded and run on godot 4.2.
+
+However, our example still has some problems:
+- Lobby id is displayed incorrectly

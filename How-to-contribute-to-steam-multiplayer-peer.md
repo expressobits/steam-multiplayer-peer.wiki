@@ -1,4 +1,4 @@
-We need you as a network developer via Steam!
+We need you as a Steam network developer!
 
 This project is currently the only way to use peer multiplayer via Steam for Godot 4!
 

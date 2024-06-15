@@ -5,7 +5,7 @@ This project is currently the only way to use peer multiplayer via Steam for God
 This page describes how you can contribute to peer!
 
 ## Pages
-- Creating PR for bugfix
+- [Creating PR for bugfix](https://github.com/expressobits/steam-multiplayer-peer/wiki/How-to-contribute-to-steam-multiplayer-peer#creating-pr-for-bugfix)
 - Updating our missing wiki
 - Contributing to the bomber-demo
 

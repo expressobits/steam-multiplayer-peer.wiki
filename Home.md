@@ -9,16 +9,15 @@
 ***
 
 ## Pages
-- [Creating PR for bugfix](https://github.com/expressobits/steam-multiplayer-peer/wiki/How-to-contribute-to-steam-multiplayer-peer#creating-pr-for-bugfix)
 - [Building the Extension](https://github.com/expressobits/steam-multiplayer-peer/wiki/Building-Steam-Multiplayer-Peer)
-- Updating our missing wiki
-- Contributing to the bomber-demo
+- Creating PR for bugfix [TODO]
 
 ## Creating PR for bugfix
 TODO
 
 ## Updating our missing wiki
-TODO
+- [ ] Complete build summary for Windows
+- [ ] Complete build summary for Linux
 
 ## Contributing to the bomber-demo
 

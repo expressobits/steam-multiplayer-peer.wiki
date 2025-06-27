@@ -7,6 +7,7 @@ This page describes how you can contribute to peer!
 
 ## Pages
 - [Creating PR for bugfix](https://github.com/expressobits/steam-multiplayer-peer/wiki/How-to-contribute-to-steam-multiplayer-peer#creating-pr-for-bugfix)
+- [Building the Extension](https://github.com/expressobits/steam-multiplayer-peer/wiki/Building-Steam-Multiplayer-Peer)
 - Updating our missing wiki
 - Contributing to the bomber-demo
 
